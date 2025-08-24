@@ -45,3 +45,4 @@ function Card({ name, image, id, price, type }) {
 }
 
 export default Card;
+/// this is card.js file
